@@ -1,0 +1,16 @@
+{
+  "name": "zama-compliance-registry",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Confidential Compliance Registry — reusable onchain primitive for KYC-attribute-based access control using FHE (Zama Developer Program S2 Builder Track)",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "compile": "pnpm --filter contracts compile",
+    "deploy:sepolia": "pnpm --filter contracts deploy:sepolia"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.12.0"
+}
